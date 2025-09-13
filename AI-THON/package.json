@@ -1,0 +1,15 @@
+{
+  "name": "ai-code-learning-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Code Learning and Debugging Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["education", "programming", "debugging", "AI"],
+  "author": "Your Name",
+  "license": "MIT"
+}
